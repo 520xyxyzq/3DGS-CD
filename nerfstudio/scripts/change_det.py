@@ -281,11 +281,11 @@ class ChangeDet:
             # print(f"row_ind: {row_ind}, col_ind: {col_ind}")
             # Update existing object point clouds
             for r, c in zip(row_ind, col_ind):
-                # check feature sim btw matched object segments
-                embed_sim = torch.cosine_similarity(
-                    pcd_embeds[r], embeds[i][c], dim=-1
-                )
                 if c < len(masks[i]):
+                    # check feature sim btw matched object segments
+                    embed_sim = torch.cosine_similarity(
+                        pcd_embeds[r], embeds[i][c], dim=-1
+                    )
                     if embed_sim.max() > embed_sim_thresh:
                         pcds[r] = torch.cat((pcds[r], new_pcds[c]), dim=0)
                         pcd_sizes[r] = pcd_size(pcds[r])
