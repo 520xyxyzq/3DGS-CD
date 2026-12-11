@@ -1202,5 +1202,6 @@ if __name__ == "__main__":
     change_det = ChangeDet(Path(args.config), Path(args.output))
     change_det.main(
         transforms_json=args.transform, configs=hyperparams,
-        checkpoint_dir=Path(args.ckpt), debug=args.debug
+        checkpoint_dir=Path(args.ckpt) if args.ckpt else None,
+        debug=args.debug
     )

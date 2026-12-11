@@ -24,6 +24,7 @@ NERFSTUDIO_FOLDER=${5:-"/home/ziqi/Packages/3dgscd"}
 MERGE_SCRIPT=${6:-"/home/ziqi/Packages/3dgscd/scripts/merge_colmap_data.py"}
 EDIT_SCRIPT=${7:-"/home/ziqi/Packages/3dgscd/scripts/edit_nerf_data.py"}
 UNDISTORT_SCRIPT=${8:-"/home/ziqi/Packages/3dgscd/scripts/undistort_transforms.py"}
+CHANGE_DET_SCRIPT=${9:-"${NERFSTUDIO_FOLDER}/nerfstudio/scripts/change_det.py"}
 
 
 # ------------------ Setup Environment ------------------
