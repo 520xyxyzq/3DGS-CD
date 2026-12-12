@@ -30,12 +30,15 @@ scene_name
   - rgb_new: Post-change images
     - Images at indices 0, 2, 4, ... are used for change detection
     - Images at indices 1, 3, 5, ... are used for evaluation
-  - masks_gt: Ground truth change masks for evaluation images
+  - masks_gt: Ground truth change masks (move-in + move-out) for evaluation images
+  - masks_gt_move_in/out: Move-in/move-out masks only (Bench, Desk, Mustard, Swap)
   - nerfstudio_models: Pre-change 3DGS model weights
   - config.yml: Config file for the pre-change 3DGS model
   - transforms.json: Pre- and post-change camera poses in NerfStudio format
   - configs.json: Hyper-parameters
 ```
+
+**Update (Dec 2026)**: Fixed missing move-out regions in `masks_gt`.
 </details>
 
 
